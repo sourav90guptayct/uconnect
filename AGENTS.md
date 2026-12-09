@@ -10,3 +10,4 @@
 - Use Storefront API 2026-10 cart mutations and persist server-returned carts in Zustand; checkout uses only Shopify-returned URLs with channel=online_store in a new tab.
 - Keep empty shop and dynamic purchase pages noindexed until sellable inventory and public content are ready.
 - Preserve existing dish antenna page paths and QR destinations when correcting model labels, so printed box codes remain usable.
+- Store model-specific installation manuals separately from datasheets in shared antenna data so support pages link to the correct document type.

@@ -2,6 +2,9 @@ import dishAntenna from "@/assets/dish-antenna-connectlh.png.asset.json";
 import datasheet29 from "@/assets/CLHDPDA29DBI-R.pdf.asset.json";
 import datasheet32 from "@/assets/CLHDPDA32DBI-R.pdf.asset.json";
 import datasheet34 from "@/assets/CLHDPDA35DBI-R.pdf.asset.json";
+import manual29 from "@/assets/CLHDPDA29DBI-installation-manual.pdf.asset.json";
+import manual32 from "@/assets/CLHDPDA32DBI-installation-manual.pdf.asset.json";
+import manual35 from "@/assets/CLHDPDA35DBI-installation-manual.pdf.asset.json";
 
 export interface DishAntenna {
   model: string;
@@ -11,6 +14,7 @@ export interface DishAntenna {
   image: string;
   description: string;
   datasheet: string;
+  userManual: string;
   title: string;
   metaDescription: string;
   frequency: string;
@@ -79,6 +83,7 @@ export const dishAntennas: DishAntenna[] = [
     image: dishAntenna.url,
     description: "ConnectLH™ 29 dBi dual-polarisation dish antenna for 4.9–5.9 GHz point-to-point wireless networks, with linear vertical and horizontal polarisation and two N-type female connectors.",
     datasheet: datasheet29.url,
+    userManual: manual29.url,
     title: "ConnectLH™ CLHDPDA29DBI | 29 dBi MIMO Dish Antenna | uConnect",
     metaDescription: "Explore the ConnectLH™ CLHDPDA29DBI 29 dBi 2×2 MIMO dish antenna for 4.9–5.9 GHz. View specifications, download the datasheet and enquire with uConnect sales.",
     frequency: "4.9–5.9 GHz",
@@ -105,6 +110,7 @@ export const dishAntennas: DishAntenna[] = [
     image: dishAntenna.url,
     description: "ConnectLH™ 32 dBi dual-polarisation dish antenna for 4.9–5.9 GHz point-to-point wireless backhaul, with a 3 ft reflector and two N-type female connectors.",
     datasheet: datasheet32.url,
+    userManual: manual32.url,
     title: "ConnectLH™ CLHDPDA32DBI | 32 dBi MIMO Dish Antenna | uConnect",
     metaDescription: "Explore the ConnectLH™ CLHDPDA32DBI 32 dBi 2×2 MIMO dish antenna for 4.9–5.9 GHz. View specifications, download the datasheet and enquire with uConnect sales.",
     frequency: "4.9–5.9 GHz",
@@ -131,6 +137,7 @@ export const dishAntennas: DishAntenna[] = [
     image: dishAntenna.url,
     description: "ConnectLH™ 34 dBi dual-polarisation dish antenna for 4.9–5.9 GHz long-haul point-to-point wireless links, with a 4 ft reflector and two N-type female connectors.",
     datasheet: datasheet34.url,
+    userManual: manual35.url,
     title: "ConnectLH™ CLHDPDA35DBI | 34 dBi MIMO Dish Antenna | uConnect",
     metaDescription: "Explore the ConnectLH™ CLHDPDA35DBI 34 dBi 2×2 MIMO dish antenna for 4.9–5.9 GHz. View specifications, download the datasheet and enquire with uConnect sales.",
     frequency: "4.9–5.9 GHz",

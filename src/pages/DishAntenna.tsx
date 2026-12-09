@@ -80,8 +80,9 @@ export default function DishAntennaPage({ product }: DishAntennaPageProps) {
               <article className="rounded-2xl border border-border bg-card p-6">
                 <BookOpen className="h-6 w-6 text-accent" aria-hidden="true" />
                 <h3 className="mt-5 text-lg font-semibold text-foreground">User manual & datasheet</h3>
-                <p className="mt-3 text-sm leading-relaxed text-muted-foreground">Open the official {product.model} technical document for electrical, mechanical and environmental specifications.</p>
-                <Button asChild variant="outline" className="mt-5 w-full"><a href={product.datasheet} target="_blank" rel="noopener noreferrer">Open product document <Download className="ml-2 h-4 w-4" /></a></Button>
+                <p className="mt-3 text-sm leading-relaxed text-muted-foreground">Download the {product.model} installation manual for assembly diagrams, required tools and mounting steps, or open its technical datasheet.</p>
+                <Button asChild variant="outline" className="mt-5 w-full"><a href={product.userManual} target="_blank" rel="noopener noreferrer">Download user manual <Download className="ml-2 h-4 w-4" /></a></Button>
+                <Button asChild variant="outline" className="mt-3 w-full"><a href={product.datasheet} target="_blank" rel="noopener noreferrer">Download datasheet <Download className="ml-2 h-4 w-4" /></a></Button>
               </article>
 
               <article className="rounded-2xl border border-border bg-card p-6">

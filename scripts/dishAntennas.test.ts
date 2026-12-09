@@ -45,3 +45,12 @@ test("filename-confirmed CLHDPDA35DBI keeps the datasheet's 34 dBi gain", () => 
   expect(dishAntennas[2]?.gain).toBe("34 ±1 dBi");
   expect(dishAntennas[2]?.datasheet).toEndWith("/CLHDPDA35DBI-R.pdf");
 });
+
+for (const model of ["CLHDPDA29DBI", "CLHDPDA32DBI", "CLHDPDA35DBI"]) {
+  test(`${model} links to its own uploaded installation manual, separate from the datasheet`, () => {
+    const product = dishAntennas.find((antenna) => antenna.model === model);
+    expect(product?.userManual).toContain("/__l5e/assets-v1/");
+    expect(product?.userManual).toEndWith(`/${model}-installation-manual.pdf`);
+    expect(product?.userManual).not.toBe(product?.datasheet);
+  });
+}
