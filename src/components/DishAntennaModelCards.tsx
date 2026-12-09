@@ -2,6 +2,7 @@ import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import { ArrowRight, Download, Mail } from "lucide-react";
 import { dishAntennas, dishAntennaEnquiry, type DishAntenna } from "@/data/dishAntennas";
+import DishAntennaCompatibility from "@/components/DishAntennaCompatibility";
 
 const specValue = (product: DishAntenna, key: string) =>
   [...product.electrical, ...product.mechanical, ...product.environmental].find(
@@ -37,6 +38,7 @@ const DishAntennaModelCards = () => (
         </p>
       </motion.div>
 
+      <div className="mt-8"><DishAntennaCompatibility /></div>
       <div className="mt-10 grid gap-6 lg:grid-cols-3">
         {dishAntennas.map((product, idx) => (
           <motion.article

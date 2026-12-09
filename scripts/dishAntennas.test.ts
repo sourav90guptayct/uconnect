@@ -3,7 +3,14 @@ import { existsSync, readFileSync } from "node:fs";
 import { createHash } from "node:crypto";
 import jsQR from "jsqr";
 import { PNG } from "pngjs";
-import { dishAntennas, dishAntennaQrUrl } from "../src/data/dishAntennas";
+import { dishAntennas, dishAntennaQrUrl, dishAntennaCompatibleOems } from "../src/data/dishAntennas";
+
+test("dish antenna compatibility lists the four user-confirmed OEM radio models", () => {
+  expect(dishAntennaCompatibleOems).toEqual([
+    { manufacturer: "RADWIN", models: ["ALPHA 500 EXT", "RADWIN 2000E"] },
+    { manufacturer: "Cambium Networks", models: ["PTP 550 EXT", "Force 300-25"] },
+  ]);
+});
 
 test("all three dish antennas have unique model-specific QR destinations", () => {
   expect(dishAntennas.map((product) => product.model)).toEqual(["CLHDPDA29DBI", "CLHDPDA32DBI", "CLHDPDA35DBI"]);

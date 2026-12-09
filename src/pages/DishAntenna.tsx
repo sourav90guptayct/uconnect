@@ -5,6 +5,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import SEO from "@/components/SEO";
 import ProductQrCode from "@/components/ProductQrCode";
+import DishAntennaCompatibility from "@/components/DishAntennaCompatibility";
 import { Button } from "@/components/ui/button";
 import { dishAntennaEnquiry, dishAntennaQrUrl, type DishAntenna } from "@/data/dishAntennas";
 
@@ -63,6 +64,10 @@ export default function DishAntennaPage({ product }: DishAntennaPageProps) {
               </div>
             </div>
           </motion.div>
+        </section>
+
+        <section className="container mx-auto px-4 pb-12 lg:pb-16" aria-label="OEM compatibility and applications">
+          <DishAntennaCompatibility />
         </section>
 
         <section id="product-support" className="border-y border-border bg-muted/30 py-12 lg:py-16" aria-labelledby="product-support-title">

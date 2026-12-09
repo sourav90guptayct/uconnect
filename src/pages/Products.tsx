@@ -17,6 +17,7 @@ import teltonikaTrm500 from "@/assets/teltonika-trm500.png.asset.json";
 import teltonikaTap400 from "@/assets/teltonika-tap400.png.asset.json";
 import teltonikaOtd500 from "@/assets/teltonika-otd500.png.asset.json";
 import { dishAntennas } from "@/data/dishAntennas";
+import DishAntennaCompatibility from "@/components/DishAntennaCompatibility";
 
 const teltonikaTiles = [
   { title: "Industrial Routers", description: "4G/5G cellular routers for enterprise, CCTV, traffic and smart-city connectivity.", image: teltonikaRutm50.url, to: "/teltonika-networks#group-routers" },
@@ -956,6 +957,8 @@ const Products = () => {
                 {productCategories[activeCategory as keyof typeof productCategories].description}
               </p>
             </div>
+
+            {activeCategory === "antennas" && <DishAntennaCompatibility />}
 
             <div className="grid gap-6">
               {productCategories[activeCategory as keyof typeof productCategories].subProducts.map((product, idx) => (

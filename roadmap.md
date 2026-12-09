@@ -31,6 +31,8 @@
 - [x] Complete test payment — 2026-11-10 verified product → cart drawer → Shopify checkout → Kolkata shipping ₹379 → documented Razorpay Visa test card → demo bank Success → Shopify “Your order is confirmed”, confirmation #V47GA89AH, total ₹9,010. Test payment only; no real card used. Owner should not fulfil this test order; GST remains blocked separately.
 # Revised antenna datasheets
 
+- [x] Add user-confirmed compatible OEM radios and telecom, railway and Indian defence applications to both antenna catalogue views and all three model pages — 11 tests pass; all five pages checked at desktop and phone sizes with no horizontal overflow.
+
 - [x] Add the three uploaded installation manuals to their matching support pages — all PDFs match uploads exactly, links open in new tabs, phone layout verified, and 10 antenna tests pass with QR destinations unchanged.
 
 - [x] Replace all three datasheet downloads with the uploaded revised PDFs.

@@ -6,6 +6,17 @@ import manual29 from "@/assets/CLHDPDA29DBI-installation-manual.pdf.asset.json";
 import manual32 from "@/assets/CLHDPDA32DBI-installation-manual.pdf.asset.json";
 import manual35 from "@/assets/CLHDPDA35DBI-installation-manual.pdf.asset.json";
 
+export const dishAntennaCompatibleOems = [
+  { manufacturer: "RADWIN", models: ["ALPHA 500 EXT", "RADWIN 2000E"] },
+  { manufacturer: "Cambium Networks", models: ["PTP 550 EXT", "Force 300-25"] },
+];
+
+export const dishAntennaApplications = [
+  { title: "Telecom carriers", description: "We supply ConnectLH™ dish antennas to major telecom carriers for mobility and enterprise applications." },
+  { title: "Railways", description: "We supply ConnectLH™ dish antennas to railways for point-to-point (PtP) connectivity." },
+  { title: "Indian defence", description: "We supply ConnectLH™ dish antennas to Indian defence for backhaul connectivity." },
+];
+
 export interface DishAntenna {
   model: string;
   path: string;
