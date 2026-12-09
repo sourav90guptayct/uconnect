@@ -11,6 +11,7 @@
 - [x] Lead each QR scan to its model-specific product page; verify the encoded destination and page on desktop/phone.
 - [ ] Publish official installation videos — user confirmed they are currently in production; add links when supplied.
 - [ ] Add exact packing lists — waiting on verified packing-list documents from the user.
+- [x] Add direct links from /products/antennas to all three dish model pages with specifications, datasheet and sales enquiry — verified 2026-12-09 on desktop and phone; encoded destinations and card links tested.
 
 # Customer acquisition and payments
 

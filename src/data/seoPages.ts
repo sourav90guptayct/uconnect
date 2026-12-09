@@ -24,6 +24,8 @@ export interface SeoPage {
   applicationsHeading: string;
   applications: string[];
   related: { label: string; to: string }[];
+  /** Renders the ConnectLH dish-antenna model cards section on this page. */
+  showDishAntennaModels?: boolean;
 }
 
 const S = "/solutions";
@@ -1072,6 +1074,7 @@ export const seoPages: SeoPage[] = [
       { label: "Microwave Backhaul", to: `${S}/microwave` },
       { label: "PoE & Power Solutions", to: `${S}/power-poe` },
     ],
+    showDishAntennaModels: true,
   },
   {
     slug: "5g-routers",

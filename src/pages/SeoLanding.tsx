@@ -4,6 +4,7 @@ import { ArrowRight, Check, Mail } from "lucide-react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import SEO from "@/components/SEO";
+import DishAntennaModelCards from "@/components/DishAntennaModelCards";
 import { getSeoPage, pagesByGroup, groupTitles, type SeoGroup, type SeoPage } from "@/data/seoPages";
 import NotFound from "@/pages/NotFound";
 
@@ -86,7 +87,9 @@ const SeoLanding = ({ page }: { page: SeoPage }) => {
           </div>
         </section>
 
-        <section className="py-16 lg:py-20">
+        {page.showDishAntennaModels && <DishAntennaModelCards />}
+
+      <section className="py-16 lg:py-20">
           <div className="container mx-auto px-6 lg:px-8">
             <div className="grid lg:grid-cols-[1fr_300px] gap-12">
               <div className="space-y-14">
