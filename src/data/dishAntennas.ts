@@ -61,10 +61,14 @@ const electricalRows = (
   ["Connectors", "2 × N-type female"],
 ];
 
-const qrCode = (model: string) => ({
-  svg: `/qr/connectlh-${model.toLowerCase()}.svg`,
-  png: `/qr/connectlh-${model.toLowerCase()}.png`,
-});
+// All three dish antennas share one box QR code for now, pointing at the
+// ConnectLH™ dish antenna listing. Model-specific codes can be restored later.
+export const dishAntennaQrTargetUrl = "https://uconnecttech.com/products?category=antennas";
+
+const sharedQrCode = {
+  svg: "/qr/connectlh-dish-antenna.svg",
+  png: "/qr/connectlh-dish-antenna.png",
+};
 
 // Sources: the corresponding official PDFs in public/datasheets.
 export const dishAntennas: DishAntenna[] = [
@@ -92,7 +96,7 @@ export const dishAntennas: DishAntenna[] = [
     electrical: electricalRows("29 ±1 dBi", "6° ±0.5°", "> 30 dB", "> 30 dB"),
     mechanical: [["Dish diameter", "650 ±10 mm (2 ft)"], ...mountingRows("5 ±0.5 kg")],
     environmental: sharedEnvironmental,
-    qrCode: qrCode("29CLH4959"),
+    qrCode: sharedQrCode,
   },
   {
     model: "32CLH4959",
@@ -118,7 +122,7 @@ export const dishAntennas: DishAntenna[] = [
     electrical: electricalRows("32 ±1 dBi", "4° ±0.5°", "> 34 dB", "> 30 dB"),
     mechanical: [["Dish diameter", "950 ±10 mm (3 ft)"], ...mountingRows("10 ±1 kg")],
     environmental: sharedEnvironmental,
-    qrCode: qrCode("32CLH4959"),
+    qrCode: sharedQrCode,
   },
   {
     model: "34CLH4959",
@@ -144,11 +148,11 @@ export const dishAntennas: DishAntenna[] = [
     electrical: electricalRows("34 ±1 dBi", "3° ±0.25°", "> 36 dB", "> 28 dB"),
     mechanical: [["Dish diameter", "1200 ±10 mm (4 ft)"], ...mountingRows("12 ±1 kg")],
     environmental: sharedEnvironmental,
-    qrCode: qrCode("34CLH4959"),
+    qrCode: sharedQrCode,
   },
 ];
 
 export const dishAntennaEnquiry = (product: Pick<DishAntenna, "model" | "subtitle">, subjectPrefix = "Sales enquiry") =>
   `mailto:reachus@youconnecttech.com?subject=${encodeURIComponent(`${subjectPrefix} — ConnectLH ${product.model} antenna`)}&body=${encodeURIComponent(`Hello uConnect team,\n\nPlease assist with the ConnectLH ${product.model} ${product.subtitle}.\n\nQuantity: \nCountry / Region: \nProject or support requirements: \nRequired delivery date: \n\nThank you.`)}`;
 
-export const dishAntennaQrUrl = (product: Pick<DishAntenna, "path">) => `https://uconnecttech.com${product.path}`;
+export const dishAntennaPageUrl = (product: Pick<DishAntenna, "path">) => `https://uconnecttech.com${product.path}`;

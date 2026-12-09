@@ -1,6 +1,6 @@
 import { Download, QrCode } from "lucide-react";
 import type { DishAntenna } from "@/data/dishAntennas";
-import { dishAntennaQrUrl } from "@/data/dishAntennas";
+import { dishAntennaQrTargetUrl } from "@/data/dishAntennas";
 import { cn } from "@/lib/utils";
 
 type QrProduct = Pick<DishAntenna, "model" | "path" | "qrCode">;
@@ -22,7 +22,7 @@ export default function ProductQrCode({ product, compact = false }: ProductQrCod
       <div className={cn("shrink-0 rounded-lg border border-border bg-background p-2", compact ? "w-24" : "mx-auto w-full max-w-56")}>
         <img
           src={product.qrCode.svg}
-          alt={`QR code opening the ConnectLH ${product.model} product support page`}
+          alt={`QR code opening the ConnectLH dish antenna product page`}
           className="block h-auto w-full"
           loading="lazy"
         />
@@ -53,7 +53,7 @@ export default function ProductQrCode({ product, compact = false }: ProductQrCod
         </div>
         {!compact && (
           <>
-            <p className="mt-4 break-all text-xs text-muted-foreground">{dishAntennaQrUrl(product)}</p>
+            <p className="mt-4 break-all text-xs text-muted-foreground">{dishAntennaQrTargetUrl}</p>
             <p className="mt-3 text-xs leading-relaxed text-muted-foreground">For box printing, use the SVG or high-resolution PNG. Keep the white border clear and test the printed code before production.</p>
           </>
         )}
