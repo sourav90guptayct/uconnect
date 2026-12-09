@@ -29,3 +29,9 @@
 - [ ] Verify GST added at checkout — fresh product → cart → checkout rechecked 2026-11-12: initially ₹8,631 includes ₹1,316.59 tax, but GST disappears after Kolkata, West Bengal 700001 delivery entry. Subtotal ₹8,631 plus shipping ₹379 totals ₹9,010 with no tax line; owner must review India tax registration/settings. No new order placed or payment attempted.
 - [x] Test real add-to-cart and checkout opening — RUT200 at ₹8,631 reaches Shopify checkout in a new tab.
 - [x] Complete test payment — 2026-11-10 verified product → cart drawer → Shopify checkout → Kolkata shipping ₹379 → documented Razorpay Visa test card → demo bank Success → Shopify “Your order is confirmed”, confirmation #V47GA89AH, total ₹9,010. Test payment only; no real card used. Owner should not fulfil this test order; GST remains blocked separately.
+# Revised antenna datasheets
+
+- [x] Replace all three datasheet downloads with the uploaded revised PDFs.
+- [x] Correct the confirmed 29 dBi model to CLHDPDA29DBI while retaining its printed QR destination.
+- [x] Use filename model labels CLHDPDA32DBI and CLHDPDA35DBI — confirmed by user; retain datasheet gain values of 32 ±1 and 34 ±1 dBi.
+- [x] Verify revised downloads and model labels on the catalogue and support pages — seven tests passed; catalogue navigation and phone pages checked; all three downloaded PDFs match uploaded files exactly.

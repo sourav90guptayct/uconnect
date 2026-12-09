@@ -1,4 +1,7 @@
 import dishAntenna from "@/assets/dish-antenna-connectlh.png.asset.json";
+import datasheet29 from "@/assets/CLHDPDA29DBI-R.pdf.asset.json";
+import datasheet32 from "@/assets/CLHDPDA32DBI-R.pdf.asset.json";
+import datasheet34 from "@/assets/CLHDPDA35DBI-R.pdf.asset.json";
 
 export interface DishAntenna {
   model: string;
@@ -66,18 +69,18 @@ const qrCode = (model: string) => ({
   png: `/qr/connectlh-${model.toLowerCase()}.png`,
 });
 
-// Sources: the corresponding official PDFs in public/datasheets.
+// Sources: the uploaded official revised datasheet assets. Legacy page paths and QR images remain stable for printed boxes.
 export const dishAntennas: DishAntenna[] = [
   {
-    model: "29CLH4959",
+    model: "CLHDPDA29DBI",
     path: "/products/29clh4959",
-    name: "29CLH4959 — 29dBi 2×2 MIMO Dish Antenna",
+    name: "CLHDPDA29DBI — 29dBi 2×2 MIMO Dish Antenna",
     subtitle: "29 dBi 2×2 MIMO dish antenna",
     image: dishAntenna.url,
     description: "ConnectLH™ 29 dBi dual-polarisation dish antenna for 4.9–5.9 GHz point-to-point wireless networks, with linear vertical and horizontal polarisation and two N-type female connectors.",
-    datasheet: "/datasheets/29CLH4959-datasheet.pdf",
-    title: "ConnectLH™ 29CLH4959 | 29 dBi MIMO Dish Antenna | uConnect",
-    metaDescription: "Explore the ConnectLH™ 29CLH4959 29 dBi 2×2 MIMO dish antenna for 4.9–5.9 GHz. View specifications, download the datasheet and enquire with uConnect sales.",
+    datasheet: datasheet29.url,
+    title: "ConnectLH™ CLHDPDA29DBI | 29 dBi MIMO Dish Antenna | uConnect",
+    metaDescription: "Explore the ConnectLH™ CLHDPDA29DBI 29 dBi 2×2 MIMO dish antenna for 4.9–5.9 GHz. View specifications, download the datasheet and enquire with uConnect sales.",
     frequency: "4.9–5.9 GHz",
     gain: "29 ±1 dBi",
     protection: "IP65",
@@ -95,15 +98,15 @@ export const dishAntennas: DishAntenna[] = [
     qrCode: qrCode("29CLH4959"),
   },
   {
-    model: "32CLH4959",
+    model: "CLHDPDA32DBI",
     path: "/products/32clh4959",
-    name: "32CLH4959 — 32dBi 2×2 MIMO Dish Antenna",
+    name: "CLHDPDA32DBI — 32dBi 2×2 MIMO Dish Antenna",
     subtitle: "32 dBi 2×2 MIMO dish antenna",
     image: dishAntenna.url,
     description: "ConnectLH™ 32 dBi dual-polarisation dish antenna for 4.9–5.9 GHz point-to-point wireless backhaul, with a 3 ft reflector and two N-type female connectors.",
-    datasheet: "/datasheets/32CLH4959-datasheet.pdf",
-    title: "ConnectLH™ 32CLH4959 | 32 dBi MIMO Dish Antenna | uConnect",
-    metaDescription: "Explore the ConnectLH™ 32CLH4959 32 dBi 2×2 MIMO dish antenna for 4.9–5.9 GHz. View specifications, download the datasheet and enquire with uConnect sales.",
+    datasheet: datasheet32.url,
+    title: "ConnectLH™ CLHDPDA32DBI | 32 dBi MIMO Dish Antenna | uConnect",
+    metaDescription: "Explore the ConnectLH™ CLHDPDA32DBI 32 dBi 2×2 MIMO dish antenna for 4.9–5.9 GHz. View specifications, download the datasheet and enquire with uConnect sales.",
     frequency: "4.9–5.9 GHz",
     gain: "32 ±1 dBi",
     protection: "IP65",
@@ -121,15 +124,15 @@ export const dishAntennas: DishAntenna[] = [
     qrCode: qrCode("32CLH4959"),
   },
   {
-    model: "34CLH4959",
+    model: "CLHDPDA35DBI",
     path: "/products/34clh4959",
-    name: "34CLH4959 — 34dBi 2×2 MIMO Dish Antenna",
+    name: "CLHDPDA35DBI — 34dBi 2×2 MIMO Dish Antenna",
     subtitle: "34 dBi 2×2 MIMO dish antenna",
     image: dishAntenna.url,
     description: "ConnectLH™ 34 dBi dual-polarisation dish antenna for 4.9–5.9 GHz long-haul point-to-point wireless links, with a 4 ft reflector and two N-type female connectors.",
-    datasheet: "/datasheets/34CLH4959-datasheet.pdf",
-    title: "ConnectLH™ 34CLH4959 | 34 dBi MIMO Dish Antenna | uConnect",
-    metaDescription: "Explore the ConnectLH™ 34CLH4959 34 dBi 2×2 MIMO dish antenna for 4.9–5.9 GHz. View specifications, download the datasheet and enquire with uConnect sales.",
+    datasheet: datasheet34.url,
+    title: "ConnectLH™ CLHDPDA35DBI | 34 dBi MIMO Dish Antenna | uConnect",
+    metaDescription: "Explore the ConnectLH™ CLHDPDA35DBI 34 dBi 2×2 MIMO dish antenna for 4.9–5.9 GHz. View specifications, download the datasheet and enquire with uConnect sales.",
     frequency: "4.9–5.9 GHz",
     gain: "34 ±1 dBi",
     protection: "IP65",

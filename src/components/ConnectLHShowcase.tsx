@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/button";
 import dishAntenna from "@/assets/dish-antenna-connectlh.png.asset.json";
 
 const featured = [
-  { name: "29CLH4959", type: "29 dBi dish antenna", image: dishAntenna.url, category: "antennas", mediaBg: "product-media-gray" },
+  { name: "CLHDPDA29DBI", type: "29 dBi dish antenna", image: dishAntenna.url, category: "antennas", mediaBg: "product-media-gray" },
   { name: "19 dBi Sector", type: "Sector antenna", image: "/products/sector-antenna-19dbi.jpg", category: "sectorAntennas" },
   { name: "ACCLH-566-100", type: "56V AC PoE injector", image: "/products/acclh-566-100.jpg", category: "poe" },
   { name: "ConnectLH™ Racks", type: "Outdoor network cabinets", image: "/products/outdoor-floor-rack.jpg", category: "racks" },

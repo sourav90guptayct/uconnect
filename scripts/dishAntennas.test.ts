@@ -6,10 +6,10 @@ import { PNG } from "pngjs";
 import { dishAntennas, dishAntennaQrUrl } from "../src/data/dishAntennas";
 
 test("all three dish antennas have unique model-specific QR destinations", () => {
-  expect(dishAntennas.map((product) => product.model)).toEqual(["29CLH4959", "32CLH4959", "34CLH4959"]);
+  expect(dishAntennas.map((product) => product.model)).toEqual(["CLHDPDA29DBI", "CLHDPDA32DBI", "CLHDPDA35DBI"]);
   expect(new Set(dishAntennas.map(dishAntennaQrUrl)).size).toBe(3);
   for (const product of dishAntennas) {
-    expect(dishAntennaQrUrl(product)).toBe(`https://uconnecttech.com/products/${product.model.toLowerCase()}`);
+    expect(dishAntennaQrUrl(product)).toBe(`https://uconnecttech.com${product.path}`);
   }
 });
 
@@ -19,7 +19,7 @@ test("each model has a distinct print-ready QR image and its official datasheet"
   for (const product of dishAntennas) {
     expect(existsSync(`public${product.qrCode.svg}`)).toBe(true);
     expect(existsSync(`public${product.qrCode.png}`)).toBe(true);
-    expect(existsSync(`public${product.datasheet}`)).toBe(true);
+    expect(product.datasheet).toContain("/__l5e/assets-v1/");
     expect(manifest.find((entry) => entry.model === product.model)?.url).toBe(dishAntennaQrUrl(product));
     const png = PNG.sync.read(readFileSync(`public${product.qrCode.png}`));
     const decoded = jsQR(new Uint8ClampedArray(png.data), png.width, png.height);
@@ -27,4 +27,21 @@ test("each model has a distinct print-ready QR image and its official datasheet"
     hashes.add(createHash("sha256").update(readFileSync(`public${product.qrCode.png}`)).digest("hex"));
   }
   expect(hashes.size).toBe(3);
+});
+
+ test("corrected 29 dBi model retains its printed QR destination", () => {
+  expect(dishAntennas[0]?.model).toBe("CLHDPDA29DBI");
+  expect(dishAntennas[0]?.path).toBe("/products/29clh4959");
+  expect(dishAntennas[0]?.gain).toBe("29 ±1 dBi");
+});
+
+test("filename-confirmed 32 dBi model keeps verified gain and revised datasheet", () => {
+  expect(dishAntennas[1]?.model).toBe("CLHDPDA32DBI");
+  expect(dishAntennas[1]?.gain).toBe("32 ±1 dBi");
+  expect(dishAntennas[1]?.datasheet).toEndWith("/CLHDPDA32DBI-R.pdf");
+});
+test("filename-confirmed CLHDPDA35DBI keeps the datasheet's 34 dBi gain", () => {
+  expect(dishAntennas[2]?.model).toBe("CLHDPDA35DBI");
+  expect(dishAntennas[2]?.gain).toBe("34 ±1 dBi");
+  expect(dishAntennas[2]?.datasheet).toEndWith("/CLHDPDA35DBI-R.pdf");
 });

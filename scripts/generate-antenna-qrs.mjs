@@ -4,7 +4,7 @@ import { resolve } from "node:path";
 
 const outputDirectory = resolve("public/qr");
 const products = ["29CLH4959", "32CLH4959", "34CLH4959"].map((model) => ({
-  model,
+  model: ({ "29CLH4959": "CLHDPDA29DBI", "32CLH4959": "CLHDPDA32DBI", "34CLH4959": "CLHDPDA35DBI" })[model],
   url: `https://uconnecttech.com/products/${model.toLowerCase()}`,
   svg: `/qr/connectlh-${model.toLowerCase()}.svg`,
   png: `/qr/connectlh-${model.toLowerCase()}.png`,
