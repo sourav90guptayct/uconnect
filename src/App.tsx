@@ -13,6 +13,7 @@ import AdminSidebar from "./components/dashboard/AdminSidebar";
 import CandidateSidebar from "./components/dashboard/CandidateSidebar";
 import EmployeeSidebar from "./components/dashboard/EmployeeSidebar";
 import RoleGuard from "./components/dashboard/RoleGuard";
+import { dishAntennas } from "./data/dishAntennas";
 
 // Public routes
 const ServicesPage = lazy(() => import("./pages/Services"));
@@ -29,7 +30,7 @@ const Governance = lazy(() => import("./pages/Governance"));
 const QualityHSE = lazy(() => import("./pages/QualityHSE"));
 const Clients = lazy(() => import("./pages/Clients"));
 const Products = lazy(() => import("./pages/Products"));
-const ConnectLH29 = lazy(() => import("./pages/ConnectLH29"));
+const DishAntennaPage = lazy(() => import("./pages/DishAntenna"));
 const Shop = lazy(() => import("./pages/Shop"));
 const TeltonikaNetworks = lazy(() => import("./pages/TeltonikaNetworks"));
 const Networks = lazy(() => import("./pages/Networks"));
@@ -90,7 +91,9 @@ const App = () => (
               <Route path="/" element={<Index />} />
               <Route path="/services" element={<ServicesPage />} />
               <Route path="/products" element={<Products />} />
-              <Route path="/products/29clh4959" element={<ConnectLH29 />} />
+              <Route path="/products/29clh4959" element={<DishAntennaPage product={dishAntennas[0]} />} />
+              <Route path="/products/32clh4959" element={<DishAntennaPage product={dishAntennas[1]} />} />
+              <Route path="/products/34clh4959" element={<DishAntennaPage product={dishAntennas[2]} />} />
               <Route path="/shop" element={<Shop />} />
               <Route path="/product/:handle" element={<Shop />} />
               <Route path="/teltonika-networks" element={<TeltonikaNetworks />} />

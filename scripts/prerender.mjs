@@ -59,6 +59,16 @@ const routes = [
     description: "Explore the ConnectLH™ 29CLH4959 29 dBi 2×2 MIMO dish antenna for 4.9–5.9 GHz. View specifications, download the datasheet and enquire with uConnect sales.",
   },
   {
+    path: "/products/32clh4959",
+    title: "ConnectLH™ 32CLH4959 | 32 dBi MIMO Dish Antenna | uConnect",
+    description: "Explore the ConnectLH™ 32CLH4959 32 dBi 2×2 MIMO dish antenna for 4.9–5.9 GHz. View specifications, download the datasheet and enquire with uConnect sales.",
+  },
+  {
+    path: "/products/34clh4959",
+    title: "ConnectLH™ 34CLH4959 | 34 dBi MIMO Dish Antenna | uConnect",
+    description: "Explore the ConnectLH™ 34CLH4959 34 dBi 2×2 MIMO dish antenna for 4.9–5.9 GHz. View specifications, download the datasheet and enquire with uConnect sales.",
+  },
+  {
     path: "/networks",
     title: "Network Deployment Services India | uConnect",
     description:

@@ -4,6 +4,14 @@
 - [x] Link catalogue, register route and add metadata/sitemap entry.
 - [x] Verify catalogue navigation, PDF, enquiry and desktop/mobile layout.
 
+# Dish-antenna box QR codes
+
+- [x] Create unique print-ready QR codes for 29CLH4959, 32CLH4959 and 34CLH4959.
+- [x] Add model-specific product/support pages with datasheets, installation support and packing-list requests.
+- [x] Lead each QR scan to its model-specific product page; verify the encoded destination and page on desktop/phone.
+- [ ] Publish official installation videos — user confirmed they are currently in production; add links when supplied.
+- [ ] Add exact packing lists — waiting on verified packing-list documents from the user.
+
 # Customer acquisition and payments
 
 - [x] Connect user's own Shopify store xzqtz8-pn (created under sourav90.gupta@gmail.com) — connected 2026-11-08; earlier replacement stores disconnected.
