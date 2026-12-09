@@ -26,6 +26,7 @@ export type Database = {
           specialization: string | null
           year_of_passing: number | null
         }
+        ComputedFields: never
         Insert: {
           candidate_id: string
           course_name: string
@@ -73,6 +74,7 @@ export type Database = {
           salary: number | null
           start_date: string
         }
+        ComputedFields: never
         Insert: {
           candidate_id: string
           company_name: string
@@ -143,6 +145,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           caste?: string | null
           created_at?: string
@@ -208,6 +211,7 @@ export type Database = {
           skill_name: string
           years_of_experience: number | null
         }
+        ComputedFields: never
         Insert: {
           candidate_id: string
           created_at?: string
@@ -244,6 +248,7 @@ export type Database = {
           message: string
           phone: string | null
         }
+        ComputedFields: never
         Insert: {
           company?: string | null
           created_at?: string
@@ -275,6 +280,7 @@ export type Database = {
           notes: string | null
           status: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           employee_id: string
@@ -322,6 +328,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           department?: string | null
@@ -380,6 +387,7 @@ export type Database = {
           title: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           assigned_by?: string | null
           assigned_date?: string
@@ -437,6 +445,7 @@ export type Database = {
           job_id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           application_status?: string
           applied_at?: string
@@ -496,6 +505,7 @@ export type Database = {
           title: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           application_count?: number | null
           application_deadline?: string | null
@@ -560,7 +570,7 @@ export type Database = {
       }
       screening_submissions: {
         Row: {
-          answers: Json
+          answers: NonNullable<Json>
           candidate_name: string
           comfortable_25k: string
           comfortable_manesar: string
@@ -590,8 +600,9 @@ export type Database = {
           video_url: string | null
           window_blurs: number
         }
+        ComputedFields: never
         Insert: {
-          answers?: Json
+          answers?: NonNullable<Json>
           candidate_name: string
           comfortable_25k: string
           comfortable_manesar: string
@@ -622,7 +633,7 @@ export type Database = {
           window_blurs?: number
         }
         Update: {
-          answers?: Json
+          answers?: NonNullable<Json>
           candidate_name?: string
           comfortable_25k?: string
           comfortable_manesar?: string
@@ -665,6 +676,7 @@ export type Database = {
           update_date: string
           update_text: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           employee_id: string
@@ -709,6 +721,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
