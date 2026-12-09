@@ -6,9 +6,9 @@
 
 # Dish-antenna box QR codes
 
-- [x] Create print-ready box QR codes for the dish antennas — 2026-12-09: one shared code for all three models per user request, encoded to https://uconnecttech.com/products?category=antennas.
-- [x] Keep model-specific product/support pages with datasheets, installation support and packing-list requests; the shared code opens the dish antenna listing where all three models are linked.
-- [ ] Restore model-specific box QR codes — switch each model back to its own page once the user wants per-model codes again.
+- [x] Create unique print-ready QR codes for 29CLH4959, 32CLH4959 and 34CLH4959.
+- [x] Add model-specific product/support pages with datasheets, installation support and packing-list requests.
+- [x] Lead each QR scan to its model-specific product page; verify the encoded destination and page on desktop/phone.
 - [ ] Publish official installation videos — user confirmed they are currently in production; add links when supplied.
 - [ ] Add exact packing lists — waiting on verified packing-list documents from the user.
 

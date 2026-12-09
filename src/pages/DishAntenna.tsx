@@ -6,7 +6,7 @@ import Footer from "@/components/Footer";
 import SEO from "@/components/SEO";
 import ProductQrCode from "@/components/ProductQrCode";
 import { Button } from "@/components/ui/button";
-import { dishAntennaEnquiry, dishAntennaPageUrl, type DishAntenna } from "@/data/dishAntennas";
+import { dishAntennaEnquiry, dishAntennaQrUrl, type DishAntenna } from "@/data/dishAntennas";
 
 interface DishAntennaPageProps {
   product: DishAntenna;
@@ -38,7 +38,7 @@ export default function DishAntennaPage({ product }: DishAntennaPageProps) {
           brand: { "@type": "Brand", name: "ConnectLH" },
           description: product.description,
           image: product.image,
-          url: dishAntennaPageUrl(product),
+          url: dishAntennaQrUrl(product),
           additionalProperty: product.electrical.map(([name, value]) => ({ "@type": "PropertyValue", name, value })),
         }}
       />
@@ -71,7 +71,7 @@ export default function DishAntennaPage({ product }: DishAntennaPageProps) {
               <div>
                 <p className="mb-3 text-sm font-semibold uppercase tracking-widest text-accent">Scan · Install · Deploy</p>
                 <h2 id="product-support-title" className="display-headline text-3xl text-foreground sm:text-4xl">Product documents & support</h2>
-                <p className="mt-4 max-w-2xl leading-relaxed text-muted-foreground">Scan the QR code on the product box to open the ConnectLH™ dish antenna page, where this model's official datasheet, installation guidance, packing information and technical specifications are available.</p>
+                <p className="mt-4 max-w-2xl leading-relaxed text-muted-foreground">Scan the QR code on the product box to return to this model-specific page for its official datasheet, installation guidance, packing information and technical specifications.</p>
               </div>
               <ProductQrCode product={product} />
             </div>
