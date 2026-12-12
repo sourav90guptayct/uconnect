@@ -739,12 +739,12 @@ const Products = () => {
           </div>
         </div>
 
-        <div className="container mx-auto px-4 py-16">
+        <div className="container mx-auto px-4 py-10">
 
         {!activeCategory && (
           <>
           {/* ConnectLH™ brand story */}
-          <div className="grid lg:grid-cols-2 gap-10 lg:gap-16 items-start mb-16">
+          <div className="grid lg:grid-cols-2 gap-10 lg:gap-16 items-start mb-10">
             <div>
               <p className="text-sm font-semibold text-accent uppercase tracking-widest mb-4">ConnectLH™ — our own brand</p>
               <h2 className="display-headline text-foreground text-3xl lg:text-4xl leading-tight">
@@ -783,7 +783,7 @@ const Products = () => {
           </div>
 
           {/* Value addition */}
-          <div className="border-t border-border pt-14 mb-16">
+          <div className="border-t border-border pt-10 mb-10">
             <p className="text-sm font-semibold text-accent uppercase tracking-widest mb-4">The uConnect value addition</p>
             <h2 className="display-headline text-foreground text-3xl lg:text-4xl leading-tight max-w-3xl">
               More than a product list — a partner behind every box.
@@ -935,7 +935,7 @@ const Products = () => {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.4 }}
-            className="space-y-10"
+            className="space-y-6"
           >
             <button
               type="button"
@@ -946,7 +946,7 @@ const Products = () => {
               All products
             </button>
 
-            <div className="border-t border-border pt-8">
+            <div className="border-t border-border pt-5">
               <div className="text-sm font-semibold text-accent uppercase tracking-widest mb-4">
                 Category
               </div>
@@ -970,7 +970,7 @@ const Products = () => {
                   className="group bg-card border border-border rounded-3xl overflow-hidden hover:border-accent/40 hover:shadow-xl transition-all duration-500"
                 >
                   <div className="grid md:grid-cols-5 gap-0">
-                    <div className={`md:col-span-2 relative p-8 flex items-center justify-center min-h-[240px] ${activeCategory === "antennas" ? "product-media-gray" : "bg-gradient-to-br from-muted/60 to-muted/20"}`}>
+                    <div className={`md:col-span-2 relative p-6 flex items-center justify-center min-h-[200px] ${activeCategory === "antennas" ? "product-media-gray" : "bg-gradient-to-br from-muted/60 to-muted/20"}`}>
                       {product.image && (
                         <img loading="lazy" decoding="async"
                           src={product.image}
@@ -979,7 +979,7 @@ const Products = () => {
                         />
                       )}
                     </div>
-                    <div className="md:col-span-3 p-8 flex flex-col justify-center space-y-5">
+                    <div className="md:col-span-3 p-6 flex flex-col justify-center space-y-4">
                       <div>
                         <h3 className="text-xl font-bold mb-2 group-hover:text-accent transition-colors duration-300">
                           {product.name}
@@ -1034,7 +1034,7 @@ const Products = () => {
         )}
 
         {/* Global reach strip */}
-        <div className="mt-16 rounded-2xl border border-border/60 bg-muted/40 px-6 py-5 flex flex-col sm:flex-row items-center justify-center gap-3 text-center sm:text-left">
+        <div className="mt-8 rounded-2xl border border-border/60 bg-muted/40 px-6 py-5 flex flex-col sm:flex-row items-center justify-center gap-3 text-center sm:text-left">
           <span className="text-xs font-semibold uppercase tracking-[0.2em] text-accent shrink-0">
             Global supply
           </span>

@@ -5,10 +5,11 @@ import jsQR from "jsqr";
 import { PNG } from "pngjs";
 import { dishAntennas, dishAntennaQrUrl, dishAntennaCompatibleOems } from "../src/data/dishAntennas";
 
-test("dish antenna compatibility lists the four user-confirmed OEM radio models", () => {
+test("dish antenna compatibility lists the user-confirmed OEM radio models", () => {
   expect(dishAntennaCompatibleOems).toEqual([
     { manufacturer: "RADWIN", models: ["ALPHA 500 EXT", "RADWIN 2000E"] },
-    { manufacturer: "Cambium Networks", models: ["PTP 550 EXT", "Force 300-25"] },
+    { manufacturer: "Cambium Networks", models: ["PTP 550 EXT", "Force 300-25", "Force 400C"] },
+    { manufacturer: "Mimosa", models: [] as string[] },
   ]);
 });
 

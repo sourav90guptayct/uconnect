@@ -11,7 +11,7 @@ const specValue = (product: DishAntenna, key: string) =>
 
 const DishAntennaModelCards = () => (
   <section
-    className="border-b border-border bg-background py-16 lg:py-20"
+    className="border-b border-border bg-background py-10 lg:py-12"
     aria-labelledby="dish-antenna-models"
   >
     <div className="container mx-auto px-6 lg:px-8">
