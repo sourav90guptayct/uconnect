@@ -161,7 +161,7 @@ const Hero = () => {
       {/* Cinematic hero — ambient sector montage with a play-to-watch film */}
       <section
         aria-labelledby="homepage-main-heading"
-        className="relative h-[88svh] min-h-[620px] sm:min-h-[520px] w-full overflow-hidden bg-primary"
+        className="relative h-[84svh] min-h-[680px] sm:min-h-[540px] w-full overflow-hidden bg-primary"
       >
         {/* Ambient still montage (Ken Burns) */}
         <AnimatePresence mode="sync">
@@ -201,7 +201,7 @@ const Hero = () => {
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
               transition={{ duration: 0.5 }}
-              className="relative h-full container mx-auto px-4 flex flex-col justify-end pb-14 lg:pb-24"
+              className="relative h-full container mx-auto px-4 flex flex-col justify-center pt-12 pb-12 lg:pt-28 lg:pb-24"
             >
               <motion.div
                 initial={{ opacity: 0, y: 28 }}
@@ -214,9 +214,10 @@ const Hero = () => {
                   <span className="t-eyebrow text-on-media/80">Designed & Engineered by uConnect Technologies</span>
                 </div>
                 <h1 id="homepage-main-heading" className="display-headline mt-6 text-on-media text-[2.05rem] leading-[1.05] sm:text-5xl lg:text-6xl xl:text-7xl">
-                  Telecom connectivity.
-                  <br />
-                  Engineered for the <span className="text-accent">real world.</span>
+                  <span className="block">Telecom connectivity.</span>
+                  <span className="block text-balance">
+                    Engineered for the <span className="text-accent">real world.</span>
+                  </span>
                 </h1>
                 <p className="mt-5 t-body-lg font-semibold text-on-media">
                   ConnectLH™ Telecom & Industrial Networking Products
