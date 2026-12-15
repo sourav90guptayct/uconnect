@@ -4,7 +4,6 @@ import { ArrowRight, ChevronDown, Play } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Link } from "react-router-dom";
 import HeroFilm from "@/components/HeroFilm";
-import sectorDesign from "@/assets/film-design.jpg";
 import sectorRailways from "@/assets/film-rail.jpg";
 import sectorPower from "@/assets/film-power.jpg";
 import sectorPorts from "@/assets/film-ports.jpg";
@@ -22,8 +21,16 @@ import tileSmartCity from "@/assets/tile-smart-city.jpg.asset.json";
 import tileCampus from "@/assets/tile-campus.jpg.asset.json";
 import tileRailHub from "@/assets/tile-rail-hub.jpg.asset.json";
 
-const sectorFrames = [
-  { image: sectorDesign, label: "Design & engineering", alt: "Engineers reviewing an infrastructure design together on screen" },
+// The first frame is the one visitors see on arrival. It is served from /public/hero at
+// fixed URLs so index.html can start loading it, and paint the same hero, before the app's
+// code arrives. Keep this markup in step with the <template id="home-shell"> in index.html.
+const HERO_FIRST_FRAME = "/hero/design-1280.webp";
+const HERO_FIRST_FRAME_SRCSET =
+  "/hero/design-800.webp 800w, /hero/design-1280.webp 1280w, /hero/design-1600.webp 1600w, /hero/design-1920.webp 1920w";
+const HERO_FIRST_FRAME_SIZES = "(max-width: 640px) 400px, 100vw";
+
+const sectorFrames: { image: string; label: string; alt: string; srcSet?: string }[] = [
+  { image: HERO_FIRST_FRAME, srcSet: HERO_FIRST_FRAME_SRCSET, label: "Design & engineering", alt: "Engineers reviewing an infrastructure design together on screen" },
   { image: sectorRailways, label: "Railways", alt: "Commuter boarding a modern train at a busy platform" },
   { image: sectorPower, label: "Power", alt: "Engineer inspecting a solar array with a tablet" },
   { image: sectorPorts, label: "Ports & logistics", alt: "Port terminal with gantry cranes working a container vessel" },
@@ -164,11 +171,14 @@ const Hero = () => {
         className="relative h-[84svh] min-h-[680px] sm:min-h-[540px] w-full overflow-hidden bg-primary"
       >
         {/* Ambient still montage (Ken Burns) */}
-        <AnimatePresence mode="sync">
+        <AnimatePresence mode="sync" initial={false}>
           {!playing && (
             <motion.img
               key={sector.image}
               src={sector.image}
+              srcSet={sector.srcSet}
+              sizes={sector.srcSet ? HERO_FIRST_FRAME_SIZES : undefined}
+              decoding={sector.srcSet ? "sync" : "async"}
               alt={sector.alt}
               initial={{ opacity: 0, scale: 1.12 }}
               animate={{ opacity: 1, scale: 1 }}
@@ -194,7 +204,7 @@ const Hero = () => {
         {playing && <HeroFilm onClose={stopFilm} />}
 
 
-        <AnimatePresence>
+        <AnimatePresence initial={false}>
           {!playing && (
             <motion.div
               initial={{ opacity: 0 }}

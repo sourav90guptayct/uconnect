@@ -8,12 +8,14 @@ import { lazy, Suspense } from "react";
 import Index from "./pages/Index";
 import ScrollToTop from "./components/ScrollToTop";
 import Analytics from "./components/Analytics";
-import DashboardLayout from "./layouts/DashboardLayout";
-import AdminSidebar from "./components/dashboard/AdminSidebar";
-import CandidateSidebar from "./components/dashboard/CandidateSidebar";
-import EmployeeSidebar from "./components/dashboard/EmployeeSidebar";
-import RoleGuard from "./components/dashboard/RoleGuard";
 import { dishAntennas } from "./data/dishAntennas";
+
+// Signed-in dashboards load on demand so public pages don't download them
+const DashboardLayout = lazy(() => import("./layouts/DashboardLayout"));
+const AdminSidebar = lazy(() => import("./components/dashboard/AdminSidebar"));
+const CandidateSidebar = lazy(() => import("./components/dashboard/CandidateSidebar"));
+const EmployeeSidebar = lazy(() => import("./components/dashboard/EmployeeSidebar"));
+const RoleGuard = lazy(() => import("./components/dashboard/RoleGuard"));
 
 // Public routes
 const ServicesPage = lazy(() => import("./pages/Services"));
