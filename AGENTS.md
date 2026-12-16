@@ -2,7 +2,7 @@
 
 - Mark route-overridable static and prerendered head tags as Helmet-managed (`data-rh="true"`) so hydration replaces fallback metadata rather than creating conflicting duplicates.
 
-- Keep dedicated ConnectLH model specifications in shared data consumed by the catalogue and model page to avoid conflicting product values.
+- Keep ConnectLH catalogue and dedicated model specifications in shared data consumed by the catalogue, model pages and datasheet generator; generate PDFs only from listed values and preserve official uploaded documents.
 - Register dedicated product routes explicitly alongside generic product landing routes, with matching prerender metadata and static sitemap entries for discovery.
 
 - Shopify is the source of purchasable product prices and stock; retain the technical catalogue separately and never invent sellable products or prices.

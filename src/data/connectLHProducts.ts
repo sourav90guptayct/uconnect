@@ -1,0 +1,607 @@
+import { dishAntennas } from "./dishAntennas";
+
+export const productCategories = {
+  ftth: {
+    title: "ConnectLH™ FTTH Products",
+    description: "FTTH Products are fiber-to-home technology solutions that deliver high speed and other services over optical fibers. These solutions meet the diverse needs and requirements of FTTH service providers. FTTH products support higher bandwidths, lower latencies, longer distances, lower costs, and lower power consumption.",
+    subProducts: [
+      {
+        name: "FMS/LIU Boxes",
+        image: "/products/fms-96-port.webp",
+        description: "Fiber management boxes organize and manage fiber optic cables and connections in a network.",
+        specs: [
+          "12 Fiber to 288 Fiber sizes",
+          "Rackmount/Wall Mount options",
+          "Multiple connectors: SC/PC, LC/PC, SC/UPC, SC APC, LC APC, E2000",
+          "Prevents damage and interference in fiber optic networks"
+        ]
+      },
+      {
+        name: "PLC Cassette Splitters",
+        image: "/products/plc-splitter.png",
+        description: "Mini cassette type PLC fiber optic splitter with plug-in-play design",
+        specs: [
+          "Fast deployment without splicing machine",
+          "Space-saving design with reliable protection",
+          "Installed in wall mount FTTH boxes",
+          "Fiber optical signal distribution"
+        ]
+      },
+      {
+        name: "ABS Fiber Optic Splitter",
+        image: "/products/abs-splitter.png",
+        description: "PLC fiber optic splitter with plastic ABS box for multiple protection",
+        specs: [
+          "1 input fiber and 2/4/8/16/32 output fibers",
+          "Easy and reliable installation",
+          "Used in outdoor fiber distribution boxes",
+          "Compact design for various connections"
+        ]
+      },
+      {
+        name: "Blockless Fiber Optic Splitters",
+        image: "/products/blockless-splitter.png",
+        description: "Mini type PLC splitter with stainless tube package",
+        specs: [
+          "1×2/4/6/8/16 split ratios",
+          "Strong protection with SC APC connectors",
+          "No fiber splice during installation",
+          "Compact structure for saving space"
+        ]
+      },
+      {
+        name: "Joint Enclosure",
+        image: "/products/joint-enclosure.png",
+        description: "Protection for fiber optic cable splicing in various environments",
+        specs: [
+          "Suitable for aerial, direct burial, and duct applications",
+          "Fire-resistant and waterproof",
+          "Quakeproof protection",
+          "Long-term use in bad natural environments"
+        ]
+      },
+      {
+        name: "Home Termination Box",
+        image: "/products/home-termination-box.png",
+        description: "FTTH connection solution at user's premises",
+        specs: [
+          "Cost-effective protection",
+          "Passive termination of fibers",
+          "Single location deployment",
+          "Reliable user-end connectivity"
+        ]
+      },
+      {
+        name: "SFP Modules",
+        image: "/products/sfp-module.png",
+        description: "Small modular transceiver for network switches and servers",
+        specs: [
+          "Hot-pluggable design",
+          "Small size for tight networking spaces",
+          "Fast communication between switches",
+          "Easy network adjustments without redesign"
+        ]
+      }
+    ]
+  },
+  fiberCables: {
+    title: "ConnectLH™ Optic Fiber Cable Assemblies",
+    description: "Cutting-edge connectivity solutions designed to propel your communication networks into the future, delivering unparalleled performance, reliability, and speed.",
+    subProducts: [
+      {
+        name: "Optic Fiber Patch Cords",
+        image: "/products/fiber-patch-cord-1.webp",
+        description: "High-speed fiber optic cable assemblies for seamless communication",
+        specs: [
+          "Lightning-fast data transmission",
+          "Precision engineering for optimal signal integrity",
+          "Versatile solutions for diverse applications",
+          "Advanced technology with superior bandwidth"
+        ]
+      },
+      {
+        name: "CPRI Cables",
+        image: "/products/fiber-patch-cord-2.webp",
+        description: "High-performance connectivity for modern communication networks",
+        specs: [
+          "Ultra-fast data transmission",
+          "Reliable link performance",
+          "Future-proof technology",
+          "Industry standards compliance"
+        ]
+      }
+    ]
+  },
+  rfCables: {
+    title: "ConnectLH™ RF Cables & Assemblies",
+    description: "Top-notch RF and coaxial cables specially designed to mitigate signal interference. These cables carry radio frequency signals with different frequencies and wavelengths for various applications.",
+    subProducts: [
+      {
+        name: "RF Jumpers",
+        image: "/products/rf-jumpers.webp",
+        description: "Professional RF cables for telecommunications applications",
+        specs: [
+          "7/8\", 1/2\" flex and super flex options",
+          "LMR 300/400 with associated RF Jumpers",
+          "Optimized signal transmission",
+          "Durable build for telecommunications environment"
+        ]
+      },
+      {
+        name: "Coaxial Cables",
+        image: "/products/coaxial-cable.png",
+        description: "High-frequency signal cables with minimal interference",
+        specs: [
+          "Copper conductors with metal shielding",
+          "Used in phone lines and cable TV",
+          "Reduced signal interference",
+          "Multiple application support"
+        ]
+      }
+    ]
+  },
+  networkCables: {
+    title: "ConnectLH™ Network & Data Cable Assemblies",
+    description: "Professional-grade network cables designed to meet the demands of modern connectivity, ensuring seamless data transfer and optimal network performance.",
+    subProducts: [
+      {
+        name: "CAT 5 Cables",
+        image: "/products/cat5-cable-assembly.webp",
+        description: "High-speed twisted pair cables for Ethernet networks",
+        specs: [
+          "Up to 100 MHz data transfer rates",
+          "Exceptional bandwidth capacity",
+          "Reduced electromagnetic interference",
+          "Plug-and-play installation"
+        ]
+      },
+      {
+        name: "CAT 6 Cables",
+        image: "/products/cat6-cable-assembly.webp",
+        description: "Enhanced performance cables for high-speed data transfer",
+        specs: [
+          "Up to 250 MHz bandwidth",
+          "Superior signal integrity",
+          "Minimized crosstalk and interference",
+          "Backward compatible with CAT 5/5e"
+        ]
+      },
+      {
+        name: "Fiber Patch Cords",
+        image: "/products/patch-cords.webp",
+        description: "High-quality fiber optic patch cables for reliable data transmission",
+        specs: [
+          "Various connector types (LC, SC, MTRJ, ST)",
+          "Rapid connection capability",
+          "Ideal for server rooms and data centers",
+          "Superior reliability and security"
+        ]
+      }
+    ]
+  },
+  specializedCables: {
+    title: "ConnectLH™ Specialized Cable Assemblies",
+    description: "Meticulously crafted cables for distinct purposes and applications, featuring customized specifications for specific requirements with precision engineering.",
+    subProducts: [
+      {
+        name: "Custom Cable Assemblies",
+        image: "/products/specialized-cable.webp",
+        description: "Tailored cables with customized specifications",
+        specs: [
+          "HDMI Cables for high-definition",
+          "SMA/QMA connectors",
+          "BNC to SMB adapters",
+          "Shielded/unshielded options with PVC and PE insulation"
+        ]
+      },
+      {
+        name: "Multipin Connectors",
+        image: "/products/multipin-connector.png",
+        description: "Specialized connectors for PCM applications",
+        specs: [
+          "8, 10, 12, and 16 pair configurations",
+          "D-connector compatibility",
+          "High performance and reliability",
+          "Industrial-grade durability"
+        ]
+      }
+    ]
+  },
+  racks: {
+    title: "ConnectLH™ Racks & Cabinets",
+    description: "Complete range of indoor wall-mount, outdoor floor-mount and data centre racks engineered for telecom, ISP and enterprise deployments. Wide-temperature operation, high-strength steel construction, and customizable IP protection for harsh outdoor environments.",
+    subProducts: [
+      {
+        name: "Wall Mount Racks — 6U / 9U / 12U / 14U",
+        image: "/products/wall-mount-rack-clh.jpg",
+        description: "Wide-temperature wall-mount racks in 1.5 mm stainless steel with branded cooling fans and structured design for higher stability.",
+        specs: [
+          "Operating temp: -30°C to +70°C",
+          "1.5 mm stainless steel construction",
+          "Superior corrosion resistance",
+          "Structured design for higher stability",
+          "Cooling fans — Rexnord / HighCool branded"
+        ]
+      },
+      {
+        name: "Outdoor Floor-Mounted Racks — IP55 / IP68",
+        image: "/products/outdoor-floor-rack.jpg",
+        description: "Outdoor floor-mounted racks in 9U–42U sizes, with customizable IP rating, 3-point door locking and natural or forced cooling.",
+        specs: [
+          "Operating temp: -30°C to +70°C",
+          "IP68 / IP55 customizable",
+          "Wide range: 9U / 24U / 32U / 42U",
+          "3-point locking with handle door mechanism",
+          "Natural cooling / forced cooling options"
+        ]
+      },
+      {
+        name: "Data Centre Racks",
+        image: "/products/data-centre-rack.jpg",
+        description: "High-strength data centre racks with optimised airflow, brushed-entry top panel apertures and 3-point locking for mission-critical environments.",
+        specs: [
+          "High strength & durability",
+          "Optimised airflow design",
+          "Brushed-entry top panel apertures",
+          "Swing handle — keyed",
+          "3-point locking system",
+          "Secure, lockable panels and doors"
+        ]
+      },
+      {
+        name: "Open Frame Racks",
+        image: "/products/open-rack-unicel.webp",
+        description: "Flexible mounting solutions with easy access and airflow",
+        specs: [
+          "Floor-standing or wall-mounted options",
+          "Two and four-post configurations",
+          "Easy access to equipment",
+          "Optimal airflow management"
+        ]
+      },
+      {
+        name: "Closed Cabinets",
+        image: "/products/enclosed-cabinet-unicel.webp",
+        description: "Secure enclosures for servers and IT equipment",
+        specs: [
+          "Locking mechanisms for security",
+          "Protection from environmental factors",
+          "Professional appearance",
+          "Dust and moisture protection"
+        ]
+      },
+      {
+        name: "Wall-Mounted Racks",
+        image: "/products/wall-mount-rack.webp",
+        description: "Space-saving enclosed racks for wall mounting",
+        specs: [
+          "Welded frames with integrated side panels",
+          "Vented top cover for cooling",
+          "Front glass door with lock",
+          "Flexible mounting locations"
+        ]
+      }
+    ]
+  },
+  bts: {
+    title: "ConnectLH™ BTS Installation Products",
+    description: "Complete range of products for Base Transceiver Station installations and site infrastructure, providing essential solutions for telecommunications installations.",
+    subProducts: [
+      {
+        name: "Cold Shrink Tubes",
+        image: "/products/cold-shrink-tube-unicel.webp",
+        description: "Revolutionary cable and connector insulation solution",
+        specs: [
+          "No heat application required",
+          "Easy installation process",
+          "Specially formulated rubber material",
+          "Contracts when supporting core is removed"
+        ]
+      },
+      {
+        name: "Tapes",
+        image: "/products/pvc-tape.webp",
+        description: "Essential insulation and bundling solutions",
+        specs: [
+          "Electrical insulation for wires and cables",
+          "Protective barrier against electrical currents",
+          "Bundling and securing applications",
+          "Versatile for various installations"
+        ]
+      },
+      {
+        name: "Cable Ties",
+        image: "/products/cable-ties-unicel.webp",
+        description: "Durable nylon straps for cable management",
+        specs: [
+          "Various lengths and strengths",
+          "Integrated locking mechanism",
+          "Quick and efficient bundling",
+          "Heavy-duty industrial applications"
+        ]
+      },
+      {
+        name: "Lugs",
+        image: "/products/lugs.webp",
+        description: "Cable lugs for secure electrical connections",
+        specs: [
+          "Copper and aluminum construction",
+          "Various sizes for different cable gauges",
+          "Excellent conductivity",
+          "Secure interface for electrical circuits"
+        ]
+      },
+      {
+        name: "Feeder Clamps",
+        image: "/products/feeder-clamps.webp",
+        description: "Cable fastening solutions for telecommunications",
+        specs: [
+          "Secures coaxial and feeder cables",
+          "Mounts to masts, towers, or walls",
+          "Ensures stability and alignment",
+          "Efficient signal transmission"
+        ]
+      },
+      {
+        name: "Weather Proofing Kits",
+        image: "/products/weather-proofing-kit.webp",
+        description: "Protection for exposed telecommunications connectors",
+        specs: [
+          "Moisture protection",
+          "Butyl and plastic tapes included",
+          "Various sizes available",
+          "Suitable for buried and exposed applications"
+        ]
+      },
+      {
+        name: "Conduits",
+        image: "/products/conduits.webp",
+        description: "Protective pathways for cables and wires",
+        specs: [
+          "PVC and metal options",
+          "Protection from environmental factors",
+          "Moisture and abrasion resistance",
+          "Organized wiring solutions"
+        ]
+      }
+    ]
+  },
+  antennas: {
+    title: "ConnectLH™ Dish Antennas",
+    description: "High-performance 2x2 MIMO dual-polarization dish antennas engineered for 4.9–5.9 GHz unlicensed and licensed bands. ConnectLH™ antennas deliver best-in-class gain, isolation, and rugged environmental durability for point-to-point wireless backhaul and public safety networks.",
+    subProducts: dishAntennas
+  },
+  poe: {
+    title: "ConnectLH™ AC & DC PoE",
+    description: "Power over Ethernet (PoE) solutions under the ConnectLH™ brand, engineered for telecom and wireless infrastructure. These PoE devices deliver reliable power and data over a single Ethernet cable, supporting RADWIN and other radio equipment with built-in surge, overload, and short-circuit protection.",
+    subProducts: [
+      {
+        name: "ACCLH-566-100 — 56V AC PoE Injector",
+        image: "/products/acclh-566-100.jpg",
+        description: "Industrial 56V AC PoE injector supporting 100M/1G/2.5G data rates with wide AC input and Energy Level 6 efficiency.",
+        specs: [
+          "Operating temp: -10°C to +70°C",
+          "Input: 90–264 VAC | Output: 12–56 VDC",
+          "100M / 1Gig / 2.5Gig data rates",
+          "Efficiency Energy Level 6",
+          "Pin 1/2/4/5 (+), 3/6/7/8 (-) — customizable"
+        ]
+      },
+      {
+        name: "ACCLH-720-50 — 24V AC PoE Injector",
+        image: "/products/acclh-720-50.jpg",
+        description: "24V AC PoE injector for lower-voltage radio and access equipment with wide AC input and Energy Level 6 efficiency.",
+        specs: [
+          "Operating temp: -10°C to +70°C",
+          "Input: 90–264 VAC | Output: 12–24 VDC",
+          "100M / 1Gig data rates",
+          "Efficiency Energy Level 6",
+          "Pin 1/2/4/5 (+), 3/6/7/8 (-) — customizable"
+        ]
+      },
+      {
+        name: "DCCLH-35-56 — 56V DC PoE Injector",
+        image: "/products/dcclh-35-56.jpg",
+        description: "DC-input PoE injector for site cabinets with battery/solar feed — wide 35–56 VDC input with up to 2.5 Gbps data.",
+        specs: [
+          "Operating temp: -10°C to +70°C",
+          "Input: 35–56 VDC | Output: 12–56 VDC",
+          "100M / 1Gig / 2.5Gig data rates",
+          "Efficiency Energy Level 6",
+          "Pin 1/2/4/5 (+), 3/6/7/8 (-) — customizable"
+        ]
+      },
+      {
+        name: "ACCLH566-056-100 — Indoor AC PoE Adapter",
+        image: "/products/ac-poe-clh.png",
+        description: "Indoor AC Power over Ethernet device supporting most RADWIN product portfolio with up to 2.5 Gbps Ethernet interface and 56W PoE power output.",
+        specs: [
+          "Input: 90–264 VAC | Output: 12–56 VDC",
+          "PoE Power: 56W | Rated Power: up to 35W",
+          "Efficiency > 85% | Energy Level 6",
+          "Two RJ45 connectors (Data In; Data + Power Out)",
+          "Overload, over-voltage & short circuit protection",
+          "Dimensions: 160×63×33 mm | Weight: 205g",
+          "Operating Temp: -10°C to +70°C | Humidity: 0–95% RH"
+        ],
+        datasheet: "/datasheets/AC_POE_CLH-056-100.pdf"
+      },
+      {
+        name: "DCCLH-35-56VDC — Extended Temp DC PoE Adapter",
+        image: "/products/dc-poe-clh.png",
+        description: "Extended temperature DC Power over Ethernet device with 48VDC input, supporting RADWIN product portfolio with up to 2.5 Gbps Ethernet and 35W PoE power.",
+        specs: [
+          "Input: 48 VDC | Output: 12–56 VDC",
+          "PoE Power: 35W | Rated Power: up to 35W",
+          "Efficiency > 85% | Isolated output",
+          "Metallic RJ45 for PoE-OUT and DATA ports",
+          "Protections: Short circuit, overload, over voltage, CC, CV",
+          "LED indication for ON and Output OK",
+          "Earthing port (6 sqmm) | Metallic RJ45 connected to earthing",
+          "Dimensions: 150×60×40 mm | Weight: 245g",
+          "Operating Temp: -20°C to +70°C | Humidity: 0–95% RH"
+        ],
+        datasheet: "/datasheets/DC_POE_CLH-35-56VDC.pdf"
+      },
+      {
+        name: "ConnectLH™ PoE Splitter",
+        image: "/products/ac-poe-clh.png",
+        description: "PoE splitter that separates power and data from a single PoE-enabled Ethernet cable, enabling non-PoE devices to be powered remotely.",
+        specs: [
+          "IEEE 802.3af/at compliant",
+          "Splits PoE into separate data and DC power",
+          "Multiple output voltage options (5V, 9V, 12V)",
+          "Compact design for easy deployment",
+          "Ideal for IP cameras, access points & sensors"
+        ]
+      },
+      {
+        name: "ConnectLH™ Gigabit PoE Midspan Injector (4-Port)",
+        image: "/products/ac-poe-clh.png",
+        description: "4-port Gigabit PoE midspan injector compliant with IEEE 802.3at, delivering up to 30W per port for powering multiple network devices.",
+        specs: [
+          "IEEE 802.3at (PoE+) compliant | 30W per port",
+          "4 Gigabit Ethernet ports",
+          "Auto-sensing PoE with short circuit protection",
+          "Desktop or rack-mount installation",
+          "Ideal for access points, IP phones & cameras"
+        ]
+      },
+      {
+        name: "ConnectLH™ Gigabit PoE Midspan Injector (8-Port)",
+        image: "/products/dc-poe-clh.png",
+        description: "8-port Gigabit PoE midspan injector for enterprise-scale deployments, providing IEEE 802.3at compliant power to multiple endpoints.",
+        specs: [
+          "IEEE 802.3at (PoE+) compliant | 30W per port",
+          "8 Gigabit Ethernet ports",
+          "Total power budget up to 240W",
+          "Auto-sensing with overload protection",
+          "1U rack-mountable for data center use"
+        ]
+      },
+      {
+        name: "ConnectLH™ 100M PoE Adapter",
+        image: "/products/ac-poe-clh.png",
+        description: "Compact 100Mbps PoE adapter delivering 18W power for smaller network devices like IP cameras and wireless access points.",
+        specs: [
+          "IEEE 802.3af compliant | 18W output",
+          "100 Mbps Fast Ethernet",
+          "Plug-and-play installation",
+          "LED power and status indicators",
+          "Compact form factor for flexible deployment"
+        ]
+      }
+    ]
+  },
+  sectorAntennas: {
+    title: "ConnectLH™ Sector Antennas",
+    description: "Dual-polarized sector antennas for 4.9–6.4 GHz unlicensed and licensed bands, engineered for WISP, point-to-multipoint backhaul and high-density wireless coverage with high cross-polarization and front-to-back isolation.",
+    subProducts: [
+      {
+        name: "16 dBi Sector Antenna — 90° Horizontal",
+        image: "/products/sector-antenna-16dbi.jpg",
+        description: "4.9–6.4 GHz dual-polarized sector antenna with 90° horizontal coverage — ideal for wide-area access deployments.",
+        specs: [
+          "Frequency: 4.9–6.4 GHz | Dual polarized",
+          "Horizontal coverage up to 90°",
+          "Vertical 8° beamwidth",
+          "Cross polarization > 25 dB",
+          "Front-to-back ratio > 30 dB"
+        ]
+      },
+      {
+        name: "19 dBi Sector Antenna — 60° Horizontal",
+        image: "/products/sector-antenna-19dbi.jpg",
+        description: "4.9–6.4 GHz dual-polarized sector antenna with 60° horizontal coverage — balanced reach and capacity for PtMP deployments.",
+        specs: [
+          "Frequency: 4.9–6.4 GHz | Dual polarized",
+          "Horizontal coverage up to 60°",
+          "Vertical 10° beamwidth",
+          "Cross polarization > 25 dB",
+          "Front-to-back ratio > 30 dB"
+        ]
+      },
+      {
+        name: "21 dBi Sector Antenna — 60° Horizontal, Narrow Beam",
+        image: "/products/sector-antenna-21dbi.jpg",
+        description: "4.9–6.4 GHz dual-polarized sector antenna with tight 4° vertical beamwidth for high-gain, long-range sector coverage.",
+        specs: [
+          "Frequency: 4.9–6.4 GHz | Dual polarized",
+          "Horizontal coverage up to 60°",
+          "Vertical 4° beamwidth",
+          "Cross polarization > 25 dB",
+          "Front-to-back ratio > 30 dB"
+        ]
+      }
+    ]
+  },
+  fabricated: {
+    title: "ConnectLH™ Fabricated Products",
+    description: "Specialized fabricated products for infrastructure support, providing sturdy and reliable frameworks for various industrial and telecommunications applications.",
+    subProducts: [
+      {
+        name: "Poles",
+        image: "/products/poles.webp",
+        description: "Integral components for supporting utilities",
+        specs: [
+          "Materials: wood, metal, or concrete",
+          "Supports electricity and telecommunications",
+          "Street lighting applications",
+          "Sturdy framework for above-ground equipment"
+        ]
+      },
+      {
+        name: "Cable Trays",
+        image: "/products/cable-trays.webp",
+        description: "Efficient cable management and support systems",
+        specs: [
+          "Galvanized steel, aluminum, or fiberglass",
+          "Secure pathway for electrical cables",
+          "Durability and corrosion resistance",
+          "Optimal performance and easy maintenance"
+        ]
+      },
+      {
+        name: "MS Stands",
+        image: "/products/ms-stands.webp",
+        description: "Mild Steel Stands for equipment support",
+        specs: [
+          "Fabricated from mild steel",
+          "Stability and durability",
+          "Supports machinery and electrical panels",
+          "Withstands heavy loads"
+        ]
+      },
+      {
+        name: "Antenna Mounts",
+        image: "/products/antenna-mounts.webp",
+        description: "Essential mounting solutions for telecommunications",
+        specs: [
+          "Secure platform for antenna positioning",
+          "Galvanized steel or aluminum construction",
+          "Withstands environmental elements",
+          "Optimal signal reception and transmission"
+        ]
+      },
+      {
+        name: "Street Light Poles",
+        image: "/products/street-light-poles.png",
+        description: "Infrastructure for street lighting and telecommunications",
+        specs: [
+          "Durable construction materials",
+          "Weather-resistant design",
+          "Multi-purpose applications",
+          "Long-lasting performance"
+        ]
+      }
+    ]
+  }
+};
+
+export const connectLHProductDatasheetSlug = (name: string) =>
+  name
+    .replace(/ConnectLH™/g, "")
+    .normalize("NFKD")
+    .replace(/[^a-zA-Z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "")
+    .toLowerCase();

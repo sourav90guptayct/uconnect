@@ -8,6 +8,7 @@
     "build": "vite build && node scripts/prerender.mjs",
     "build:dev": "vite build --mode development && node scripts/prerender.mjs",
     "generate:antenna-qrs": "node scripts/generate-antenna-qrs.mjs",
+    "generate:connectlh-datasheets": "python3 scripts/generate-connectlh-datasheets.py",
     "lint": "eslint .",
     "preview": "vite preview"
   },

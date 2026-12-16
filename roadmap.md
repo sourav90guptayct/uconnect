@@ -1,3 +1,9 @@
+# ConnectLH product datasheets
+
+- [x] Generate 44 branded PDFs for every listed ConnectLH product that lacked an official download, using only existing catalogue specifications; all pages passed text and visual QA.
+- [x] Add downloads to every category while preserving the three official dish datasheets and two existing PoE PDFs — all 49 unique PDF responses verified in the preview, including a real click.
+- [x] Validate desktop/phone layout, no horizontal overflow, 15 passing tests and successful preview builds.
+
 # Antenna product page
 
 - [x] Add 29CLH4959 page using existing PDF specifications and enquiry links.
